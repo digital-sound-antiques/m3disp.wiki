@@ -1,4 +1,3 @@
-# 実験的仕様について
 M<sup>3</sup>disp では、いくつかの実験的な機能が利用可能です。
 これらの機能は予告なく削除される場合があります。
 
@@ -7,9 +6,13 @@ M<sup>3</sup>disp では、いくつかの実験的な機能が利用可能で�
 以下のURLに対応しています。
 
 - MSXplay.com の共有URL
-- Google Drive の共有URL（リンクを知っている人全員が開けるURL）
+- Google Drive の共有URL
+  - リンクを知っている人全員が開けるURLである必要があります。
+    - URLの例: https://drive.google.com/file/d/175W_QCnz-YSRICB4KHKKQsPZtBgVRv-I/view?usp=sharing
   - 単一の音楽データまたは、ZIPファイルの共有リンクに対応しています。フォルダへのリンクには対応していません。
 - Dropbox の共有URL（リンクを知っている人全員が開けるURL）
+  - リンクを知っている人全員が開けるURLである必要があります。
+    - URLの例: https://www.dropbox.com/scl/fi/5lx1qyf1rp2qfbo91j5iw/bwv816.zip?rlkey=lhwb4vnf5dztxismoaladi0wj&st=wkkocw8q&dl=0
   - 単一の音楽データまたは、ZIPファイルの共有リンクに対応しています。フォルダへのリンクには対応していません。 
 - GitHubリポジトリ上のファイルのURL
   - 単一の音楽データまたは、M3UファイルのURLに対応しています。詳しくは「GitHubリポジトリ上のファイルを開く」節を参照してください。
@@ -45,7 +48,7 @@ M<sup>3</sup>dispはGitHubリポジトリ上のファイルのURLを開くこと
 URLのリンク先がM3Uファイルだった場合は、そのM3Uが存在するGitHubリポジトリのディレクトリを検索し、
 M3U中に記述されたファイルをすべて読み込みます。
 
-- 読み込み可能なM3Uの例) https://github.com/mmlbox/bwv816/blob/main/index.m3u
+- URLの例) https://github.com/mmlbox/bwv816/blob/main/index.m3u
 
 
 
