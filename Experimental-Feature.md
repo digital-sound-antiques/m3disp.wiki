@@ -5,17 +5,17 @@ M³disp では、いくつかの実験的な機能が利用可能です。
 プレイリストのメニューの「Open URL...」から、音楽データのURLを指定して演奏することができます。以下のURLに対応しています。
 
 #### MSXplay.com の共有URL
-- URLの例: https://f.msxplay.com/NEQazYgOc0nz
+- URLの例: `https://f.msxplay.com/NEQazYgOc0nz`
 
 #### Google Drive の共有URL
 - 公開URL（リンクを知っている人全員が開けるURL）である必要があります。
 - 単一の音楽データまたは、ZIPファイルの共有リンクに対応しています。フォルダへのリンクには対応していません。
-- URLの例: https://drive.google.com/file/d/175W_QCnz-YSRICB4KHKKQsPZtBgVRv-I/view?usp=sharing
+- URLの例: `https://drive.google.com/file/d/175W_QCnz-YSRICB4KHKKQsPZtBgVRv-I/view?usp=sharing`
 
 #### Dropbox の共有URL（リンクを知っている人全員が開けるURL）
 - 公開URL（リンクを知っている人全員が開けるURL）である必要があります。
 - 単一の音楽データまたは、ZIPファイルの共有リンクに対応しています。フォルダへのリンクには対応していません。 
-- URLの例: https://www.dropbox.com/scl/fi/5lx1qyf1rp2qfbo91j5iw/bwv816.zip?rlkey=lhwb4vnf5dztxismoaladi0wj&st=wkkocw8q&dl=0
+- URLの例: `https://www.dropbox.com/scl/fi/5lx1qyf1rp2qfbo91j5iw/bwv816.zip?rlkey=lhwb4vnf5dztxismoaladi0wj&st=wkkocw8q&dl=0`
 
 #### GitHubリポジトリ上のファイルのURL 
 次の形式のURLに対応しています。
@@ -25,7 +25,7 @@ M³disp では、いくつかの実験的な機能が利用可能です。
 URLのリンク先がM3Uファイルだった場合は、そのM3Uが存在するGitHubリポジトリのディレクトリを検索し、
 M3U中に記述されたファイルをすべて読み込みます。
 
-- URLの例) https://github.com/mmlbox/bwv816/blob/main/index.m3u
+- URLの例) `https://github.com/mmlbox/bwv816/blob/main/index.m3u`
 
 #### その他
 上記以外でもM³dispのドメイン(m3.ym2413.com)に対して[CORSアクセスを許可しているサイト](https://developer.mozilla.org/ja/docs/Web/HTTP/CORS)のURLであれば読み込み可能です。ただし、最近はCORSアクセスを禁止しているサイトが多いため、利用可能なサイトは限定的です。
