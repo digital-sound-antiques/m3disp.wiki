@@ -54,7 +54,7 @@ https://m3.ym2413.com?open=https://github.com/mmlbox/bwv816/blob/main/bwv816_1.m
 
 #### 注意事項
 - もし「Open URL...」メニューからは開けるが、`?open={URL}` 指定ではうまく開かない場合、URLを[パーセントエンコーディング](https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%BC%E3%82%BB%E3%83%B3%E3%83%88%E3%82%A8%E3%83%B3%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0)してください。
-- URLへの[データURI](https://developer.mozilla.org/ja/docs/Web/URI/Schemes/data)を指定した場合の動作保証はありません。
+- URLへ[データURI](https://developer.mozilla.org/ja/docs/Web/URI/Schemes/data)を指定した場合の動作保証はありません。
 
 ## ZIPファイル対応
 M<sup>3</sup>dispでZIPファイルを開いた場合、ZIPファイルを解凍してその中のデータを演奏します。
