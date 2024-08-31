@@ -30,14 +30,18 @@ M<sup>3</sup>disp では、いくつかの実験的な機能が利用可能で�
 各社クラウドサービス側のアップデートやポリシー変更により読み込めなくなる可能性があります。
 
 ## URLを直接開いてM<sup>3</sup>dispを起動する
-M<sup>3</sup>disp のURLの直後に以下のように `?open=<URL>` クエリを追加すると、M<sup>3</sup>dispの起動直後に指定した`<URL>`を開きます。
-
+M<sup>3</sup>disp のURLの直後に以下のように `?open={URL}` クエリを追加すると、M<sup>3</sup>dispの起動直後に指定した`{URL}`を開きます。
 ```
-https://m3.ym2413.com?open=<URL>
+https://m3.ym2413.com?open={URL}
 ```
+具体例としては、
+```
+https://m3.ym2413.com?open=https://github.com/mmlbox/bwv816/blob/main/bwv816_1.mgs
+```
+のようになります。
 
-- `<URL>` 部分には `https://` で始まるURLを指定してください。
-- URLが正しくM<sup>3</sup>dispで開けるかどうかは、前述のOpen URL...機能で確認してください。
+#### 注意事項
+- `{URL}`部分に与えるURLが正しくM<sup>3</sup>dispで開けるかどうかは、前述のOpen URL...機能で確認してください。
 - もしOpen URL...メニューからは開けるが、`?open=<URL>` だとうまく開かない場合、[パーセントエンコーディング](https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%BC%E3%82%BB%E3%83%B3%E3%83%88%E3%82%A8%E3%83%B3%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0)したURLを指定すると解決する場合があります。
 
 ## ZIPファイル対応
