@@ -1,7 +1,9 @@
+# M<sup>3</sup>disp Help
+## 実験的仕様について
 M<sup>3</sup>disp では、いくつかの実験的な機能が利用可能です。
 これらの機能は予告なく削除される場合があります。
 
-## URLを開く機能（Open URL...メニュー）
+### URLを開く機能（Open URL...メニュー）
 プレイリストのメニューの「Open URL...」から、音楽データのURLを指定して演奏することができます。
 以下のURLに対応しています。
 
@@ -19,7 +21,7 @@ M<sup>3</sup>disp では、いくつかの実験的な機能が利用可能で�
 なお、各社クラウドのURLは、各社クラウドサービスが動作保証しているものではありません。
 各社クラウドサービス側のアップデートやポリシー変更により読み込めなくなる可能性があります。
 
-## URLを直接開いてM<sup>3</sup>dispを起動する
+### URLを直接開いてM<sup>3</sup>dispを起動する
 M<sup>3</sup>disp のURLの直後に `?open=<URL>` クエリを追加すると、M<sup>3</sup>dispの起動直後に指定した`<URL>`を開きます。
 
 ```
@@ -30,12 +32,12 @@ https://m3.ym2413.com?open=<URL>
 - URLが正しくM<sup>3</sup>dispで開けるかどうかは、前述のOpen URL...機能で確認してください。
 - もしOpen URL...メニューからは開けるが、`?open=<URL>` だとうまく開かない場合、[パーセントエンコーディング](https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%BC%E3%82%BB%E3%83%B3%E3%83%88%E3%82%A8%E3%83%B3%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0)したURLを指定すると解決する場合があります。
 
-## ZIPファイル対応
+### ZIPファイル対応
 M<sup>3</sup>dispでZIPファイルを開いた場合、ZIPファイルを解凍してその中のデータを演奏します。
 - ZIPファイルの中に、PLSファイルやM3Uファイルがあった場合はそれを参照して曲順が決まります。
 - [NEZplugのExtended Playlist形式](https://nezplug.sourceforge.net/in_nez.txt)のPLSファイルの読み込みにも対応しています。
 
-## GitHubリポジトリ上のファイルを開く
+### GitHubリポジトリ上のファイルを開く
 M<sup>3</sup>dispはGitHubリポジトリ上のファイルのURLを開くことが可能です。次の形式のURLに対応しています。
 
 - `https://github.com/{username}/{repo_name}/blob/{branch}/{file}`
