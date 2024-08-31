@@ -18,18 +18,7 @@ M³disp では、いくつかの実験的な機能が利用可能です。
 - URLの例: https://www.dropbox.com/scl/fi/5lx1qyf1rp2qfbo91j5iw/bwv816.zip?rlkey=lhwb4vnf5dztxismoaladi0wj&st=wkkocw8q&dl=0
 
 #### GitHubリポジトリ上のファイルのURL 
-- 単一の音楽データまたは、M3UファイルのURLに対応しています。
-- 詳しくは「GitHubリポジトリ上のファイルを開く」節を参照してください。
-
-上記以外でもM³dispのドメイン(m3.ym2413.com)に対して[CORSアクセスを許可しているサイト](https://developer.mozilla.org/ja/docs/Web/HTTP/CORS)のURLであれば読み込み可能です。しかし、最近はCORSアクセスを禁止しているサイトが多いので、利用可能なサイトはかなり限られます。
-
-#### 注意事項
-M³dispへの対応は、各社クラウドサービスが動作保証しているものではありません。
-各社クラウドサービス側のアップデートやポリシー変更により読み込めなくなる可能性があります。
-
-## GitHubリポジトリ上のファイルを開く
-M³dispはGitHubリポジトリ上のファイルのURLを開くことが可能です。次の形式のURLに対応しています。
-
+次の形式のURLに対応しています。
 - `https://github.com/{username}/{repo_name}/blob/{branch}/{file}`
 - `https://raw.githubusercontent.com/{username}/{repo_name}/{branch}/{file}`
 
@@ -37,6 +26,13 @@ URLのリンク先がM3Uファイルだった場合は、そのM3Uが存在す�
 M3U中に記述されたファイルをすべて読み込みます。
 
 - URLの例) https://github.com/mmlbox/bwv816/blob/main/index.m3u
+
+#### その他
+上記以外でもM³dispのドメイン(m3.ym2413.com)に対して[CORSアクセスを許可しているサイト](https://developer.mozilla.org/ja/docs/Web/HTTP/CORS)のURLであれば読み込み可能です。ただし、最近はCORSアクセスを禁止しているサイトが多いため、利用可能なサイトは限定的です。
+
+#### 注意事項
+M³dispからのURL読み込みは、各社クラウドサービスが動作保証しているものではありません。
+各社クラウドサービス側のアップデートやポリシー変更により読み込めなくなる可能性があります。
 
 ## 起動時にURLを開く
 M³disp のURLの後に `?open={URL}` クエリを追加すると、M<sup>3</sup>dispを起動した直後に指定した`{URL}`を開きます。
@@ -57,7 +53,8 @@ https://m3.ym2413.com?open=https://github.com/mmlbox/bwv816/blob/main/bwv816_1.m
 - URLへ[データURI](https://developer.mozilla.org/ja/docs/Web/URI/Schemes/data)を指定した場合の動作保証はありません。
 
 ## ZIPファイル対応
-M³dispでZIPファイルを開いた場合、ZIPファイルを解凍してその中のデータを演奏します。
+M³dispで開いたファイルがZIPファイルだった場合、解凍してその中のデータを演奏します。
+
 - ZIPファイルの中に、PLSファイルやM3Uファイルがあった場合はそれを参照して曲順が決まります。
 - [NEZplugのExtended Playlist形式](https://nezplug.sourceforge.net/in_nez.txt)のPLSファイルの読み込みにも対応しています。
 
