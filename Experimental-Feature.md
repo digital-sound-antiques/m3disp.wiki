@@ -36,7 +36,7 @@ https://m3.ym2413.com?open={URL}
 ```
 具体例としては、
 ```
-https://m3.ym2413.com?open=https://github.com/mmlbox/bwv816/blob/main/bwv816_1.mgs
+https://m3.ym2413.com?open=https://github.com/mmlbox/bwv816/blob/main/index.m3u
 ```
 のようになります。
 
