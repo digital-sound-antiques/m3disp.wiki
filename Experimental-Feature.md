@@ -28,7 +28,7 @@ M3U中に記述されたファイルをすべて読み込みます。
 - URLの例) `https://github.com/mmlbox/bwv816/blob/main/index.m3u`
 
 #### その他
-上記以外でもM³dispのドメイン(m3.ym2413.com)に対して[CORSアクセスを許可しているサイト](https://developer.mozilla.org/ja/docs/Web/HTTP/CORS)のURLであれば読み込み可能です。ただし、最近はCORSアクセスを禁止しているサイトが多いため、利用可能なサイトは限定的です。
+上記以外でもM³dispのドメイン(m3.ym2413.com)に対して[CORSを許可しているサイト](https://developer.mozilla.org/ja/docs/Web/HTTP/CORS)のURLであれば読み込み可能です。ただし、最近はCORSを禁止しているサイトが多いため、利用可能なサイトは限定的です。
 
 #### 注意事項
 M³dispからのURL読み込みは、各社クラウドサービスが動作保証しているものではありません。
